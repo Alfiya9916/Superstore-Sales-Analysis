@@ -17,7 +17,7 @@ Link: [https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales]
 - Created new columns: Order Year, Order Month, Shipping Days
 
 ## Dashboard
-![Dashboard](Superstoresalesdashboard.png)
+![Dashboard](Superstore%20sales%20dashboard.png)
 
 The dashboard includes:
 - Sales by Category
@@ -32,10 +32,10 @@ The dashboard includes:
 3. East and West regions generate more profit than Central and South.
 
 ## Recommendation
-[Promote Technology products more, since they drive the highest sales.]
+Promote Technology products more, since they drive the highest sales.
 
 ## Files
-- superstore_dashboard.xlsx: Excel file with cleaned data and dashboard
+- superstore data .xlsx: Excel file with cleaned data and dashboard
 
 ## Author
 Alfiya Sultana
