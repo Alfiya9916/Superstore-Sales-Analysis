@@ -17,7 +17,7 @@ Link: [https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales]
 - Created new columns: Order Year, Order Month, Shipping Days
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Superstoresalesdashboard.png)
 
 The dashboard includes:
 - Sales by Category
